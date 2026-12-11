@@ -1,0 +1,10 @@
+{
+  "api_key": "***",
+  "api_secret": "***",
+  "aktif": false,
+  "ortam": "testnet",
+  "kaldirac": 5,
+  "kaldirac_ozel": {},
+  "coin_sayisi": 5,
+  "max_toplam_zarar": 0.25
+}

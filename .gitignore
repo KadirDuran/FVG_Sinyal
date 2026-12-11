@@ -1,0 +1,7 @@
+# Beyaz liste: yalnizca kod yuklenir. Anahtarlar, parolalar, loglar, islem kayitlari ve yedekler ASLA eklenmez.
+*
+!.gitignore
+!*.py
+!*.ps1
+!README.md
+!*.ornek.json
